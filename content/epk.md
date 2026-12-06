@@ -18,8 +18,6 @@ IG: https://www.instagram.com/meatisdeadnl?igsh=MWZxNjd5cXhhbXhqNw==
 
 FB: https://www.facebook.com/profile.php?id=61561627836590
 
-## Band members
-Leon, Bruno, Daan
 
 ## Contact
 - Email: meatisdead@tutamail.com
