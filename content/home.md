@@ -1,5 +1,5 @@
 ## Welcome to Meat Is Dead
-Don't agree with our message? --> go here: https://3minutes.wtf
+Don't agree with our message? --> go here: https://3minutes.wtf/MTSDD
 
 Agree with our message? --> go here: https://challenge22.org
 
